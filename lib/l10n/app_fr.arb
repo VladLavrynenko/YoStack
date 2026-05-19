@@ -1,0 +1,18 @@
+{
+  "appTitle": "YoStack",
+  "home": "Accueil",
+  "settings": "Paramètres",
+  "quickControls": "Commandes Rapides",
+  "quickYo": "Yo Rapide",
+  "inDevelopment": "En développement",
+  "quickYoStack": "Pile Yo Rapide",
+  "stackDepth": "Profondeur de la pile : {depth}",
+  "wordToPush": "Mot à ajouter",
+  "defaultsToYo": "Par défaut \"Yo\"",
+  "pushYo": "Yo",
+  "pop": "Retirer",
+  "stackCopied": "Pile copiée dans le presse-papiers !",
+  "copyStack": "Copier la pile",
+  "shareStack": "Partager la pile",
+  "emptyStackHint": "La pile est vide.\nAjoutez un mot pour commencer !"
+}

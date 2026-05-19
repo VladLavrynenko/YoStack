@@ -1,0 +1,18 @@
+{
+  "appTitle": "YoStack",
+  "home": "Головна",
+  "settings": "Налаштування",
+  "quickControls": "Швидке управління",
+  "quickYo": "Швидкий Yo",
+  "inDevelopment": "В розробці",
+  "quickYoStack": "Стек Швидкого Yo",
+  "stackDepth": "Глибина стека: {depth}",
+  "wordToPush": "Слово для додавання",
+  "defaultsToYo": "За замовчуванням \"Yo\"",
+  "pushYo": "Yo",
+  "pop": "Видалити",
+  "stackCopied": "Стек скопійовано в буфер обміну!",
+  "copyStack": "Копіювати стек",
+  "shareStack": "Поділитися стеком",
+  "emptyStackHint": "Стек порожній.\nДодайте слово, щоб почати!"
+}
