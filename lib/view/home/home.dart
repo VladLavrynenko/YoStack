@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import '../../core/services/app_preferences.dart';
 import '../../l10n/app_localizations.dart';
 import '../yo_stack/quick_yo.dart';
+import '../yo_stack/secure_yo.dart';
 
 class HomeView extends StatelessWidget {
   final AppPreferences prefs;
@@ -28,7 +29,7 @@ class HomeView extends StatelessWidget {
               crossAxisSpacing: 16,
               mainAxisSpacing: 16,
               children: [
-                _buildQuickControlCard(
+                _buildControlCard(
                   context,
                   title: l10n.quickYo,
                   icon: Icons.add,
@@ -41,9 +42,18 @@ class HomeView extends StatelessWidget {
                     );
                   },
                 ),
-                _buildDisabledCard(
+                _buildControlCard(
                   context,
-                  title: l10n.inDevelopment,
+                  title: l10n.secureYo,
+                  icon: Icons.lock_outline,
+                  onTap: () {
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (context) => SecureYoView(prefs: prefs),
+                      ),
+                    );
+                  },
                 ),
                 _buildDisabledCard(
                   context,
@@ -61,7 +71,8 @@ class HomeView extends StatelessWidget {
     );
   }
 
-  Widget _buildQuickControlCard(
+  /// Quick Access to different Yos
+  Widget _buildControlCard(
     BuildContext context, {
     required String title,
     required IconData icon,

@@ -4,8 +4,16 @@
   "settings": "Settings",
   "quickControls": "Quick Controls",
   "quickYo": "Quick Yo",
+  "secureYo": "Secure Yo",
   "inDevelopment": "In development",
   "quickYoStack": "Quick Yo Stack",
+  "secureYoStack": "Secure Yo Stack",
+  "autoDeleteTimer": "Auto-Delete Timer",
+  "timerOff": "Off (Never)",
+  "timer1Day": "1 Day",
+  "timer1Week": "1 Week",
+  "timer1Month": "1 Month",
+  "timer1Year": "1 Year",
   "stackDepth": "Stack Depth: {depth}",
   "@stackDepth": {
     "placeholders": {

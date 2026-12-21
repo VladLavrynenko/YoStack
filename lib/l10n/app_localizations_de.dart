@@ -24,10 +24,34 @@ class AppLocalizationsDe extends AppLocalizations {
   String get quickYo => 'Schnell Yo';
 
   @override
+  String get secureYo => 'Sicheres Yo';
+
+  @override
   String get inDevelopment => 'In Entwicklung';
 
   @override
-  String get quickYoStack => 'Schnell Yo Stack';
+  String get quickYoStack => 'Schnell Yo Stapel';
+
+  @override
+  String get secureYoStack => 'Sicheres Yo Stapel';
+
+  @override
+  String get autoDeleteTimer => 'Auto-Lösch-Timer';
+
+  @override
+  String get timerOff => 'Aus (Nie)';
+
+  @override
+  String get timer1Day => '1 Tag';
+
+  @override
+  String get timer1Week => '1 Woche';
+
+  @override
+  String get timer1Month => '1 Monat';
+
+  @override
+  String get timer1Year => '1 Jahr';
 
   @override
   String stackDepth(int depth) {

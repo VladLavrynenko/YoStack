@@ -134,6 +134,12 @@ abstract class AppLocalizations {
   /// **'Quick Yo'**
   String get quickYo;
 
+  /// No description provided for @secureYo.
+  ///
+  /// In en, this message translates to:
+  /// **'Secure Yo'**
+  String get secureYo;
+
   /// No description provided for @inDevelopment.
   ///
   /// In en, this message translates to:
@@ -145,6 +151,48 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Quick Yo Stack'**
   String get quickYoStack;
+
+  /// No description provided for @secureYoStack.
+  ///
+  /// In en, this message translates to:
+  /// **'Secure Yo Stack'**
+  String get secureYoStack;
+
+  /// No description provided for @autoDeleteTimer.
+  ///
+  /// In en, this message translates to:
+  /// **'Auto-Delete Timer'**
+  String get autoDeleteTimer;
+
+  /// No description provided for @timerOff.
+  ///
+  /// In en, this message translates to:
+  /// **'Off (Never)'**
+  String get timerOff;
+
+  /// No description provided for @timer1Day.
+  ///
+  /// In en, this message translates to:
+  /// **'1 Day'**
+  String get timer1Day;
+
+  /// No description provided for @timer1Week.
+  ///
+  /// In en, this message translates to:
+  /// **'1 Week'**
+  String get timer1Week;
+
+  /// No description provided for @timer1Month.
+  ///
+  /// In en, this message translates to:
+  /// **'1 Month'**
+  String get timer1Month;
+
+  /// No description provided for @timer1Year.
+  ///
+  /// In en, this message translates to:
+  /// **'1 Year'**
+  String get timer1Year;
 
   /// No description provided for @stackDepth.
   ///
