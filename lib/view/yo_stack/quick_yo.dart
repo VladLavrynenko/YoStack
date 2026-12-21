@@ -74,7 +74,7 @@ class _QuickYoViewState extends State<QuickYoView> {
 
   void _shareStack() {
     if (_yoStack.isEmpty) return;
-    Share.share(_getStackText());
+    SharePlus.instance.share(ShareParams(text: _getStackText()));
   }
 
   void _copyStack(AppLocalizations l10n) {
@@ -174,7 +174,7 @@ class _QuickYoViewState extends State<QuickYoView> {
                             child: Container(
                               decoration: BoxDecoration(
                                 color: item.isPinned
-                                    ? colorScheme.primaryContainer.withOpacity(0.3)
+                                    ? colorScheme.primaryContainer.withValues(alpha: 0.3)
                                     : colorScheme.secondaryContainer,
                                 borderRadius: BorderRadius.circular(8),
                                 border: Border.all(
