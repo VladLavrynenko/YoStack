@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:share_plus/share_plus.dart';
 
+import '../../core/services/app_preferences.dart';
 import '../../l10n/app_localizations.dart';
 
 class YoItem {
@@ -12,7 +13,9 @@ class YoItem {
 }
 
 class QuickYoView extends StatefulWidget {
-  const QuickYoView({super.key});
+  final AppPreferences? prefs;
+
+  const QuickYoView({super.key, this.prefs});
 
   @override
   State<QuickYoView> createState() => _QuickYoViewState();
@@ -31,7 +34,8 @@ class _QuickYoViewState extends State<QuickYoView> {
   void _pushYo() {
     setState(() {
       final text = _controller.text.trim();
-      _yoStack.add(YoItem(text: text.isNotEmpty ? text : 'Yo'));
+      final defaultWord = widget.prefs?.quickYoDefaultWord ?? 'Yo';
+      _yoStack.add(YoItem(text: text.isNotEmpty ? text : defaultWord));
       _controller.clear();
     });
   }

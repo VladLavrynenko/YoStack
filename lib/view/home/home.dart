@@ -1,9 +1,12 @@
 import 'package:flutter/material.dart';
+import '../../core/services/app_preferences.dart';
 import '../../l10n/app_localizations.dart';
 import '../yo_stack/quick_yo.dart';
 
 class HomeView extends StatelessWidget {
-  const HomeView({super.key});
+  final AppPreferences prefs;
+
+  const HomeView({super.key, required this.prefs});
 
   @override
   Widget build(BuildContext context) {
@@ -32,7 +35,9 @@ class HomeView extends StatelessWidget {
                   onTap: () {
                     Navigator.push(
                       context,
-                      MaterialPageRoute(builder: (context) => const QuickYoView()),
+                      MaterialPageRoute(
+                        builder: (context) => QuickYoView(prefs: prefs),
+                      ),
                     );
                   },
                 ),

@@ -1,28 +1,44 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
+import 'core/services/app_preferences.dart';
 import 'core/theme/app_theme.dart';
 import 'l10n/app_localizations.dart';
 import 'view/home/home.dart';
 import 'view/settings/settings.dart';
 
-void main() {
-  runApp(const MyApp());
+void main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  final prefs = await AppPreferences.init();
+  runApp(MyApp(prefs: prefs));
 }
 
 class MyApp extends StatefulWidget {
-  const MyApp({super.key});
+  final AppPreferences prefs;
+
+  const MyApp({super.key, required this.prefs});
 
   @override
   State<MyApp> createState() => _MyAppState();
 }
 
 class _MyAppState extends State<MyApp> {
-  ThemeMode _themeMode = ThemeMode.system;
+  late ThemeMode _themeMode;
+
+  @override
+  void initState() {
+    super.initState();
+    _themeMode = widget.prefs.themeMode;
+  }
+
+  void _changeThemeMode(ThemeMode mode) {
+    setState(() {
+      _themeMode = mode;
+    });
+    widget.prefs.setThemeMode(mode);
+  }
 
   void _toggleTheme(bool isOn) {
-    setState(() {
-      _themeMode = isOn ? ThemeMode.dark : ThemeMode.light;
-    });
+    _changeThemeMode(isOn ? ThemeMode.dark : ThemeMode.light);
   }
 
   @override
@@ -46,7 +62,9 @@ class _MyAppState extends State<MyApp> {
       darkTheme: AppTheme.darkTheme,
       themeMode: _themeMode,
       home: MainScreen(
+        prefs: widget.prefs,
         onThemeChanged: _toggleTheme,
+        onThemeModeChanged: _changeThemeMode,
         currentThemeMode: _themeMode,
       ),
     );
@@ -54,12 +72,16 @@ class _MyAppState extends State<MyApp> {
 }
 
 class MainScreen extends StatefulWidget {
+  final AppPreferences prefs;
   final Function(bool) onThemeChanged;
+  final ValueChanged<ThemeMode> onThemeModeChanged;
   final ThemeMode currentThemeMode;
 
   const MainScreen({
     super.key,
+    required this.prefs,
     required this.onThemeChanged,
+    required this.onThemeModeChanged,
     required this.currentThemeMode,
   });
 
@@ -69,11 +91,6 @@ class MainScreen extends StatefulWidget {
 
 class _MainScreenState extends State<MainScreen> {
   int _selectedIndex = 0;
-
-  static const List<Widget> _widgetOptions = <Widget>[
-    HomeView(),
-    SettingsView(),
-  ];
 
   void _onItemTapped(int index) {
     setState(() {
@@ -87,6 +104,14 @@ class _MainScreenState extends State<MainScreen> {
     bool isDarkMode = widget.currentThemeMode == ThemeMode.dark ||
         (widget.currentThemeMode == ThemeMode.system &&
             MediaQuery.of(context).platformBrightness == Brightness.dark);
+
+    final widgetOptions = <Widget>[
+      HomeView(prefs: widget.prefs),
+      SettingsView(
+        prefs: widget.prefs,
+        onThemeModeChanged: widget.onThemeModeChanged,
+      ),
+    ];
 
     return Scaffold(
       appBar: AppBar(
@@ -104,7 +129,7 @@ class _MainScreenState extends State<MainScreen> {
           ),
         ],
       ),
-      body: _widgetOptions.elementAt(_selectedIndex),
+      body: widgetOptions.elementAt(_selectedIndex),
       bottomNavigationBar: NavigationBar(
         onDestinationSelected: _onItemTapped,
         selectedIndex: _selectedIndex,
