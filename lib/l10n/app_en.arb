@@ -1,0 +1,25 @@
+{
+  "appTitle": "YoStack",
+  "home": "Home",
+  "settings": "Settings",
+  "quickControls": "Quick Controls",
+  "quickYo": "Quick Yo",
+  "inDevelopment": "In development",
+  "quickYoStack": "Quick Yo Stack",
+  "stackDepth": "Stack Depth: {depth}",
+  "@stackDepth": {
+    "placeholders": {
+      "depth": {
+        "type": "int"
+      }
+    }
+  },
+  "wordToPush": "Word to push",
+  "defaultsToYo": "Defaults to \"Yo\"",
+  "pushYo": "Yo",
+  "pop": "Pop",
+  "stackCopied": "Stack copied to clipboard!",
+  "copyStack": "Copy Stack",
+  "shareStack": "Share Stack",
+  "emptyStackHint": "Stack is empty.\nPush a word to start!"
+}

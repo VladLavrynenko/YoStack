@@ -1,0 +1,18 @@
+{
+  "appTitle": "YoStack",
+  "home": "Home",
+  "settings": "Impostazioni",
+  "quickControls": "Controlli Rapidi",
+  "quickYo": "Yo Rapido",
+  "inDevelopment": "In sviluppo",
+  "quickYoStack": "Stack Yo Rapido",
+  "stackDepth": "Profondità stack: {depth}",
+  "wordToPush": "Parola da aggiungere",
+  "defaultsToYo": "Predefinito \"Yo\"",
+  "pushYo": "Yo",
+  "pop": "Rimuovi",
+  "stackCopied": "Stack copiato negli appunti!",
+  "copyStack": "Copia Stack",
+  "shareStack": "Condividi Stack",
+  "emptyStackHint": "Lo stack è vuoto.\nAggiungi una parola per iniziare!"
+}

@@ -1,0 +1,18 @@
+{
+  "appTitle": "YoStack",
+  "home": "Startseite",
+  "settings": "Einstellungen",
+  "quickControls": "Schnellsteuerung",
+  "quickYo": "Schnell Yo",
+  "inDevelopment": "In Entwicklung",
+  "quickYoStack": "Schnell Yo Stack",
+  "stackDepth": "Stapelhöhe: {depth}",
+  "wordToPush": "Wort zum Hinzufügen",
+  "defaultsToYo": "Standard ist \"Yo\"",
+  "pushYo": "Yo",
+  "pop": "Entfernen",
+  "stackCopied": "Stapel in die Zwischenablage kopiert!",
+  "copyStack": "Stapel kopieren",
+  "shareStack": "Stapel teilen",
+  "emptyStackHint": "Stapel ist leer.\nFügen Sie ein Wort hinzu, um zu beginnen!"
+}
