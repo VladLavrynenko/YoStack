@@ -27,6 +27,9 @@ class AppLocalizationsIt extends AppLocalizations {
   String get secureYo => 'Yo Sicuro';
 
   @override
+  String get caveYo => 'Caverna Yos';
+
+  @override
   String get inDevelopment => 'In sviluppo';
 
   @override
@@ -34,6 +37,9 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get secureYoStack => 'Stack Yo Sicuro';
+
+  @override
+  String get caveYoStack => 'Caverna Yos - Stack multipli';
 
   @override
   String get autoDeleteTimer => 'Timer di eliminazione';
@@ -52,6 +58,41 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get timer1Year => '1 anno';
+
+  @override
+  String get addStack => 'Aggiungi Stack';
+
+  @override
+  String get stackName => 'Nome Stack';
+
+  @override
+  String get deleteStack => 'Elimina Stack';
+
+  @override
+  String get confirmDeleteStack =>
+      'Sei sicuro di voler eliminare questo stack?';
+
+  @override
+  String get biometricReason => 'Autenticati per accedere a Yo Sicuro';
+
+  @override
+  String get biometricReasonCave => 'Autenticati per accedere a Caverna Yos';
+
+  @override
+  String get biometricAuthFailed => 'Autenticazione fallita';
+
+  @override
+  String get biometricsSettingTitle => 'Blocco biometrico per Yo Sicuro';
+
+  @override
+  String get biometricsCaveSettingTitle => 'Blocco biometrico per Caverna Yos';
+
+  @override
+  String get timerOnlyEditableWhenEmpty =>
+      'Il timer può essere modificato solo quando lo stack è vuoto o nelle Impostazioni.';
+
+  @override
+  String get secureYoSettings => 'Impostazioni Yo Sicuro';
 
   @override
   String stackDepth(int depth) {

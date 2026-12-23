@@ -27,6 +27,9 @@ class AppLocalizationsFr extends AppLocalizations {
   String get secureYo => 'Yo Sécurisé';
 
   @override
+  String get caveYo => 'Grotte Yos';
+
+  @override
   String get inDevelopment => 'En développement';
 
   @override
@@ -34,6 +37,9 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get secureYoStack => 'Pile Yo Sécurisée';
+
+  @override
+  String get caveYoStack => 'Grotte Yos - Piles multiples';
 
   @override
   String get autoDeleteTimer => 'Minuteur de suppression';
@@ -52,6 +58,44 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get timer1Year => '1 an';
+
+  @override
+  String get addStack => 'Ajouter une pile';
+
+  @override
+  String get stackName => 'Nom de la pile';
+
+  @override
+  String get deleteStack => 'Supprimer la pile';
+
+  @override
+  String get confirmDeleteStack =>
+      'Voulez-vous vraiment supprimer cette pile ?';
+
+  @override
+  String get biometricReason =>
+      'Veuillez vous authentifier pour accéder à Yo Sécurisé';
+
+  @override
+  String get biometricReasonCave =>
+      'Veuillez vous authentifier pour accéder à Grotte Yos';
+
+  @override
+  String get biometricAuthFailed => 'Échec de l\'authentification';
+
+  @override
+  String get biometricsSettingTitle => 'Verrouillage biométrique';
+
+  @override
+  String get biometricsCaveSettingTitle =>
+      'Verrouillage biométrique pour Grotte Yos';
+
+  @override
+  String get timerOnlyEditableWhenEmpty =>
+      'Le minuteur ne peut être modifié que si la pile est vide ou dans les Paramètres.';
+
+  @override
+  String get secureYoSettings => 'Paramètres Yo Sécurisé';
 
   @override
   String stackDepth(int depth) {

@@ -27,6 +27,9 @@ class AppLocalizationsUk extends AppLocalizations {
   String get secureYo => 'Захищений Yo';
 
   @override
+  String get caveYo => 'Печера Yos';
+
+  @override
   String get inDevelopment => 'В розробці';
 
   @override
@@ -34,6 +37,9 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String get secureYoStack => 'Стек Захищеного Yo';
+
+  @override
+  String get caveYoStack => 'Печера Yos - Декілька стеків';
 
   @override
   String get autoDeleteTimer => 'Таймер автовидалення';
@@ -52,6 +58,43 @@ class AppLocalizationsUk extends AppLocalizations {
 
   @override
   String get timer1Year => '1 рік';
+
+  @override
+  String get addStack => 'Додати стек';
+
+  @override
+  String get stackName => 'Назва стека';
+
+  @override
+  String get deleteStack => 'Видалити стек';
+
+  @override
+  String get confirmDeleteStack => 'Ви впевнені, що хочете видалити цей стек?';
+
+  @override
+  String get biometricReason =>
+      'Пройдіть автентифікацію для доступу до Захищеного Yo';
+
+  @override
+  String get biometricReasonCave =>
+      'Пройдіть автентифікацію для доступу до Печери Yos';
+
+  @override
+  String get biometricAuthFailed => 'Помилка автентифікації';
+
+  @override
+  String get biometricsSettingTitle => 'Біометричний захист';
+
+  @override
+  String get biometricsCaveSettingTitle =>
+      'Біометричний захист для Печери Yos';
+
+  @override
+  String get timerOnlyEditableWhenEmpty =>
+      'Таймер можна змінити лише тоді, коли стек порожній, або в Налаштуваннях.';
+
+  @override
+  String get secureYoSettings => 'Налаштування Захищеного Yo';
 
   @override
   String stackDepth(int depth) {

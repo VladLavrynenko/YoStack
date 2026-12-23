@@ -140,6 +140,12 @@ abstract class AppLocalizations {
   /// **'Secure Yo'**
   String get secureYo;
 
+  /// No description provided for @caveYo.
+  ///
+  /// In en, this message translates to:
+  /// **'Cave Yos'**
+  String get caveYo;
+
   /// No description provided for @inDevelopment.
   ///
   /// In en, this message translates to:
@@ -157,6 +163,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Secure Yo Stack'**
   String get secureYoStack;
+
+  /// No description provided for @caveYoStack.
+  ///
+  /// In en, this message translates to:
+  /// **'Cave Yos - Multiple Stacks'**
+  String get caveYoStack;
 
   /// No description provided for @autoDeleteTimer.
   ///
@@ -193,6 +205,72 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'1 Year'**
   String get timer1Year;
+
+  /// No description provided for @addStack.
+  ///
+  /// In en, this message translates to:
+  /// **'Add Stack'**
+  String get addStack;
+
+  /// No description provided for @stackName.
+  ///
+  /// In en, this message translates to:
+  /// **'Stack Name'**
+  String get stackName;
+
+  /// No description provided for @deleteStack.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete Stack'**
+  String get deleteStack;
+
+  /// No description provided for @confirmDeleteStack.
+  ///
+  /// In en, this message translates to:
+  /// **'Are you sure you want to delete this stack?'**
+  String get confirmDeleteStack;
+
+  /// No description provided for @biometricReason.
+  ///
+  /// In en, this message translates to:
+  /// **'Please authenticate to access Secure Yo'**
+  String get biometricReason;
+
+  /// No description provided for @biometricAuthFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Authentication failed'**
+  String get biometricAuthFailed;
+
+  /// No description provided for @biometricsSettingTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Require Biometrics for Secure Yo'**
+  String get biometricsSettingTitle;
+
+  /// No description provided for @biometricsCaveSettingTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Require Biometrics for Cave Yos'**
+  String get biometricsCaveSettingTitle;
+
+  /// No description provided for @biometricReasonCave.
+  ///
+  /// In en, this message translates to:
+  /// **'Please authenticate to access Cave Yos'**
+  String get biometricReasonCave;
+
+  /// No description provided for @timerOnlyEditableWhenEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'Timer can only be changed when stack is empty or in Settings.'**
+  String get timerOnlyEditableWhenEmpty;
+
+  /// No description provided for @secureYoSettings.
+  ///
+  /// In en, this message translates to:
+  /// **'Secure Yo Settings'**
+  String get secureYoSettings;
 
   /// No description provided for @stackDepth.
   ///

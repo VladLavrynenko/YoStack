@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+import 'package:yo_stack/core/services/app_preferences.dart';
 import 'package:yo_stack/core/services/secure_yo_storage.dart';
 import 'package:yo_stack/l10n/app_localizations.dart';
 import 'package:yo_stack/view/yo_stack/secure_yo.dart';
@@ -11,6 +13,9 @@ void main() {
 
   setUp(() {
     FlutterSecureStorage.setMockInitialValues({});
+    SharedPreferences.setMockInitialValues({
+      'require_biometrics_secure_yo': false,
+    });
   });
 
   Widget buildTestWidget(Widget child) {
@@ -27,9 +32,10 @@ void main() {
   }
 
   testWidgets('SecureYoView displays title and auto delete timer', (WidgetTester tester) async {
+    final prefs = await AppPreferences.init();
     final storage = SecureYoStorage();
 
-    await tester.pumpWidget(buildTestWidget(SecureYoView(storage: storage)));
+    await tester.pumpWidget(buildTestWidget(SecureYoView(prefs: prefs, storage: storage)));
     await tester.pumpAndSettle();
 
     expect(find.text('Secure Yo Stack'), findsOneWidget);
@@ -38,9 +44,10 @@ void main() {
   });
 
   testWidgets('SecureYoView push and pop items', (WidgetTester tester) async {
+    final prefs = await AppPreferences.init();
     final storage = SecureYoStorage();
 
-    await tester.pumpWidget(buildTestWidget(SecureYoView(storage: storage)));
+    await tester.pumpWidget(buildTestWidget(SecureYoView(prefs: prefs, storage: storage)));
     await tester.pumpAndSettle();
 
     // Enter custom word

@@ -27,6 +27,9 @@ class AppLocalizationsDe extends AppLocalizations {
   String get secureYo => 'Sicheres Yo';
 
   @override
+  String get caveYo => 'Höhlen Yos';
+
+  @override
   String get inDevelopment => 'In Entwicklung';
 
   @override
@@ -34,6 +37,9 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get secureYoStack => 'Sicheres Yo Stapel';
+
+  @override
+  String get caveYoStack => 'Höhlen Yos - Mehrere Stapel';
 
   @override
   String get autoDeleteTimer => 'Auto-Lösch-Timer';
@@ -52,6 +58,43 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get timer1Year => '1 Jahr';
+
+  @override
+  String get addStack => 'Stapel hinzufügen';
+
+  @override
+  String get stackName => 'Stapelname';
+
+  @override
+  String get deleteStack => 'Stapel löschen';
+
+  @override
+  String get confirmDeleteStack =>
+      'Sind Sie sicher, dass Sie diesen Stapel löschen möchten?';
+
+  @override
+  String get biometricReason =>
+      'Bitte authentifizieren Sie sich, um auf Sicheres Yo zuzugreifen';
+
+  @override
+  String get biometricReasonCave =>
+      'Bitte authentifizieren Sie sich, um auf Höhlen Yos zuzugreifen';
+
+  @override
+  String get biometricAuthFailed => 'Authentifizierung fehlgeschlagen';
+
+  @override
+  String get biometricsSettingTitle => 'Biometrische Sperre für Sicheres Yo';
+
+  @override
+  String get biometricsCaveSettingTitle => 'Biometrische Sperre für Höhlen Yos';
+
+  @override
+  String get timerOnlyEditableWhenEmpty =>
+      'Der Timer kann nur geändert werden, wenn der Stapel leer ist oder in den Einstellungen.';
+
+  @override
+  String get secureYoSettings => 'Sicheres Yo Einstellungen';
 
   @override
   String stackDepth(int depth) {

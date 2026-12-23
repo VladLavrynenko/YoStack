@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import '../../core/services/app_preferences.dart';
 import '../../l10n/app_localizations.dart';
+import '../yo_stack/cave_yo.dart';
 import '../yo_stack/quick_yo.dart';
 import '../yo_stack/secure_yo.dart';
 
@@ -55,9 +56,18 @@ class HomeView extends StatelessWidget {
                     );
                   },
                 ),
-                _buildDisabledCard(
+                _buildControlCard(
                   context,
-                  title: l10n.inDevelopment,
+                  title: l10n.caveYo,
+                  icon: Icons.folder_special_outlined,
+                  onTap: () {
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (context) => CaveYoView(prefs: prefs),
+                      ),
+                    );
+                  },
                 ),
                 _buildDisabledCard(
                   context,

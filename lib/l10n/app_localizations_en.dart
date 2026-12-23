@@ -27,6 +27,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get secureYo => 'Secure Yo';
 
   @override
+  String get caveYo => 'Cave Yos';
+
+  @override
   String get inDevelopment => 'In development';
 
   @override
@@ -34,6 +37,9 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get secureYoStack => 'Secure Yo Stack';
+
+  @override
+  String get caveYoStack => 'Cave Yos - Multiple Stacks';
 
   @override
   String get autoDeleteTimer => 'Auto-Delete Timer';
@@ -52,6 +58,41 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get timer1Year => '1 Year';
+
+  @override
+  String get addStack => 'Add Stack';
+
+  @override
+  String get stackName => 'Stack Name';
+
+  @override
+  String get deleteStack => 'Delete Stack';
+
+  @override
+  String get confirmDeleteStack =>
+      'Are you sure you want to delete this stack?';
+
+  @override
+  String get biometricReason => 'Please authenticate to access Secure Yo';
+
+  @override
+  String get biometricReasonCave => 'Please authenticate to access Cave Yos';
+
+  @override
+  String get biometricAuthFailed => 'Authentication failed';
+
+  @override
+  String get biometricsSettingTitle => 'Require Biometrics for Secure Yo';
+
+  @override
+  String get biometricsCaveSettingTitle => 'Require Biometrics for Cave Yos';
+
+  @override
+  String get timerOnlyEditableWhenEmpty =>
+      'Timer can only be changed when stack is empty or in Settings.';
+
+  @override
+  String get secureYoSettings => 'Secure Yo Settings';
 
   @override
   String stackDepth(int depth) {
